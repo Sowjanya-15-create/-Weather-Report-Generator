@@ -1,0 +1,5 @@
+
+Weather Report for March:
+Average Temperature: 31.35°C
+Highest: 32.2°C on Day 18
+Lowest: 30.5°C on Day 15
